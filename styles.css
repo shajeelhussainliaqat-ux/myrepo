@@ -1,0 +1,7 @@
+h1 {
+  font-size: 3rem; /* Bada aur noticeable heading */
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+  text-align: center;
+}
